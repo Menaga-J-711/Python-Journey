@@ -33,7 +33,34 @@ The focus was on understanding how a function can perform a specific operation i
 
 ---
 
+## 🧠 3. Important Practice
 
+I also practiced converting some of my **previous programs into functions**.
+
+This helped me understand why functions are useful and how they can make existing programs more organized and reusable.
+
+### 📌 Day 3 — Calculator
+
+The calculator logic can be divided into separate functions:
+
+```text
+calculator
+    ↓
+add()
+subtract()
+multiply()
+divide()
+```
+
+### 📌 Day 5 — Grade Calculator
+
+The grade calculator logic can be organized into a function:
+
+```text
+grade_calculator()
+```
+
+This is where I started seeing **why functions actually matter**.
 
 ---
 
@@ -69,8 +96,6 @@ This makes the calculator logic **organized, reusable, and easier to understand*
 
 ---
 
-
-```
 
 ---
 
