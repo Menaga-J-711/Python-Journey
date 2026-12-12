@@ -129,7 +129,12 @@
 # [2, 'Menaga', 56, 'Listing elements', 'Largest', 88]
 
 # - [10 ] Reverse a list
-mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
-mylist2 = mylist[::-1]
-print(f"Original List : {mylist}")
-print(f"Reversed List : {mylist2}")
+# mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
+# mylist2 = mylist[::-1]
+# print(f"Original List : {mylist}")
+# print(f"Reversed List : {mylist2}")
+
+
+# #OP
+# Original List : [2, 'Menaga', 56, 'Listing elements', 'Largest', 88]
+# Reversed List : [88, 'Largest', 'Listing elements', 56, 'Menaga', 2]
