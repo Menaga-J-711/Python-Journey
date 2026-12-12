@@ -92,3 +92,44 @@
 
 # # #OP
 # # [2, 'Menaga', 'Karthiga', 56, 'Listing elements', 'Largest', 88]
+
+# - [ 8 ] Remove elements
+
+#Using Remove Function
+#on the remove function, we have to give the value which we need to remove from the list
+# mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
+# res = mylist.remove(2)
+# print(res)
+# print(mylist)
+
+# # #OP
+# # ['Menaga', 56, 'Listing elements', 'Largest', 88]
+
+
+#Using pop function
+#pop funciton deletes the last element in the list aslo we can specify the particular index
+
+# mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
+# res = mylist.pop(2)
+# print(mylist)
+
+
+# # #OP
+# # [2, 'Menaga', 'Listing elements', 'Largest', 88]
+
+# - [ 9 ] Slice a list
+
+# mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
+# # mylist2 = mylist[2::]
+# #Copying List 
+# mylist2 = mylist[::]
+# print(mylist2)
+
+# #OP
+# [2, 'Menaga', 56, 'Listing elements', 'Largest', 88]
+
+# - [10 ] Reverse a list
+mylist = [2,'Menaga',56,'Listing elements',"Largest",88]
+mylist2 = mylist[::-1]
+print(f"Original List : {mylist}")
+print(f"Reversed List : {mylist2}")
