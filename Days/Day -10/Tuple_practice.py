@@ -32,9 +32,9 @@
 
 # - [ ] Find an element's index
 
-# mytuple =(78,"Menaga","Chennai", "Velacherry",True,90,90,90,78)
-# print(mytuple.index("Menaga"))
-# print(mytuple.index(True))
+mytuple =(78,"Menaga",89,"Chennai", "Velacherry",True,90,90,90,78)
+print(mytuple.index("Menaga"))
+print(mytuple.index(True))
 
 # # output
 # # 1
