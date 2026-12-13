@@ -33,9 +33,9 @@
 # # ['Menaga', '22', 'CSE', 'PSR', '8.2']
 # # ('Menaga', '22', 'CSE', 'PSR', '8.2')
 
-# # --------Un Packed Student Details-----------
-# # Name    : Menaga
-# # Age   : 22
-# # Department    : CSE
-# # College    : PSR
-# # CGPA    : 8.2
+# ------------Un Packed Student Details-----------
+# Name    : Menaga
+# Age   : 22
+# Department    : CSE
+# College    : PSR
+# CGPA    : 8.2
