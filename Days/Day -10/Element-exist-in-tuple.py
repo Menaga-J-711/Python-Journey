@@ -1,6 +1,6 @@
 # - [ ] Check whether an element exists
 
-mytuple =(78,"Menaga","Chennai", "Velacherry",True,90,90,90,78)
+# mytuple =(78,"Menaga","Chennai", "Velacherry",True,90,90,89,90,78)
 # if "Menaga" not in mytuple:
 #     print("Element  not Present")
 # else:
