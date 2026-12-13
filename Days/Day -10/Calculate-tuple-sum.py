@@ -7,15 +7,15 @@
 #we can convert tuple-->list using list() and list--->tuple using tuple()
 
 #TO get tuple value in integer type we using this line
-# mylist = tuple(map(int,input("Enter numbers for calculation (separate each value by comma ) : ").split()))
-# # print(f"This is List {mylist}")
-# mytuple = tuple(mylist)
-# print(f"This is Tuple {mytuple}")
-# count =0
-# for i in range(len(mytuple)):
-#     count +=mytuple[i]
+mylist = tuple(map(int,input("Enter numbers for calculation (separate each value by space ) : ").split()))
+# print(f"This is List {mylist}")
+mytuple = tuple(mylist)
+print(f"This is Tuple {mytuple}")
+counting =0
+for i in range(len(mytuple)):
+    counting +=mytuple[i]
 
-# print("The sum of elements in the tuple :", count)
+print("The sum of elements in the tuple :", counting)
 
 
 # # #OP
