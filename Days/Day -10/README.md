@@ -1,4 +1,4 @@
-    # 🚀 Day 10 — Tuples
+# 🚀 Day 10 — Tuples
 
 Tuples are another Python collection, but the big difference from lists is:
 
