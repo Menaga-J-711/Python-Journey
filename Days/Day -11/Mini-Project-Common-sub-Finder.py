@@ -1,0 +1,60 @@
+# 🛠️ 4. Mini Project — Common Subjects Finder using set
+# Imagine two students have selected subjects.
+# Student A:
+# Python, Java, SQL, Linux
+
+# Student B:
+# Python, SQL, HTML, CSS
+
+# Use sets to find:
+# Common subjects:
+# Python
+# SQL
+
+# Student A only:
+# Java
+# Linux
+
+# Student B only:
+# HTML
+# CSS
+
+# All subjects:
+# Python
+# Java
+# SQL
+# Linux
+# HTML
+# CSS 
+
+student_1 ,student_2= input("Enter Name of Student A and B (Separate by space): ").split()
+print()
+
+myset_1 = {"Python", "Java", "SQL", "Linux"}
+myset_2 ={"Python", "SQL", "HTML", "CSS"}
+
+#Using sets to find the common subject of both students
+
+common_sub = myset_1.intersection(myset_2)
+print(f" The Common Subject btw {student_1} and {student_2} :\n {common_sub}")
+
+# Student A only:
+only_1 = myset_1.difference(myset_2)
+
+print(f" The Subjects {student_1} taking alone :\n {only_1}")
+
+
+# Student B only:
+
+only_2 = myset_2.difference(myset_1)
+
+print(f" The Subjects {student_2} taking alone :\n {only_2}")
+
+# All subjects:
+
+print("--------Listing All the Subjects ---------")
+all_sub = myset_1.union(myset_2)
+print(all_sub)
+
+#To list all those subject in one by one
+
