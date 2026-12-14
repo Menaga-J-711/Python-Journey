@@ -54,7 +54,7 @@ print(f" The Subjects {student_2} taking alone :\n {only_2}")
 
 print("--------Listing All the Subjects ---------")
 all_sub = myset_1.union(myset_2)
-print("By as set:" all_sub)
+print("By as set:", all_sub)
 
 #To list all those subject in one by one
 #change the set into tuple and unpack into varialbes
