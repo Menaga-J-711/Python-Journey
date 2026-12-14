@@ -54,7 +54,7 @@ print(f" The Subjects {student_2} taking alone :\n {only_2}")
 
 print("--------Listing All the Subjects ---------")
 all_sub = myset_1.union(myset_2)
-print(all_sub)
+print("By as set:" all_sub)
 
 #To list all those subject in one by one
 #change the set into tuple and unpack into varialbes
@@ -62,3 +62,22 @@ print(all_sub)
 mytuple =tuple(all_sub)
 var1,var2,var3,var4,var5,var6 = mytuple
 print(f"{var1}\n{var2}\n{var3}\n{var4}\n{var5}\n{var6}")
+
+
+#OP
+# Enter Name of Student A and B (Separate by space): mena dhuya
+
+#  The Common Subject btw mena and dhuya :
+#  {'SQL', 'Python'}
+#  The Subjects mena taking alone :
+#  {'Linux', 'Java'}
+#  The Subjects dhuya taking alone :
+#  {'CSS', 'HTML'}
+# --------Listing All the Subjects ---------
+# {'SQL', 'CSS', 'Linux', 'Java', 'Python', 'HTML'}
+# SQL
+# CSS
+# Linux
+# Java
+# Python
+# HTML
