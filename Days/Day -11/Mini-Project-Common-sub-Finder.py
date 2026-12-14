@@ -57,4 +57,8 @@ all_sub = myset_1.union(myset_2)
 print(all_sub)
 
 #To list all those subject in one by one
+#change the set into tuple and unpack into varialbes
 
+mytuple =tuple(all_sub)
+var1,var2,var3,var4,var5,var6 = mytuple
+print(f"{var1},{var2},{var3},{var4},{var5},{var6}")
