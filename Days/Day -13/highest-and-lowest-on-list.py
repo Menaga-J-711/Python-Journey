@@ -10,7 +10,7 @@
 # # Lowest Value : 12
 
 
-# #decalring list
+# #decalring list by the user or setting default
 
 # # list1 = (input("Enter elements of list (separated by space) :")).split()
 # # print(list1)
