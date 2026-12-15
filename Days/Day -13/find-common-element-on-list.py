@@ -26,12 +26,12 @@
 
 # set1= set(list1)
 # set2=set(list2)
-# common_set=set1.intersection(set2)
-# common_list =list(common_set)
+# commons_set=set1.intersection(set2)
+# commons_list =list(commons_set)
 # print()
 # print("---------Common On the given lists -----------")
 # print()
-# print(f"The given list \nList 1 :{list1}\nList 2 :{list2}\nCommon element among the list : {common_list}")
+# print(f"The given list \nList 1 :{list1}\nList 2 :{list2}\nCommon element among the list : {commons_list}")
 
 
 # #OP
