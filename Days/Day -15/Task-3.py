@@ -66,15 +66,15 @@
 
 
 
-# # #OP
-# # Enter mark of subject 1: 90
-# # Enter mark of subject 2: 90
-# # Enter mark of subject 3: 90
-# # Enter mark of subject 4: 90
-# # Enter mark of subject 5: 90
-# # Marks :[90, 90, 90, 90, 90]
-# # Average :90.0
-# # Grade: A
+# #OP
+# Enter mark of subject 1: 90
+# Enter mark of subject 2: 90
+# Enter mark of subject 3: 90
+# Enter mark of subject 4: 90
+# Enter mark of subject 5: 90
+# Marks :[90, 90, 90, 90, 90]
+# Average :90.0
+# Grade: A
 
 
 
